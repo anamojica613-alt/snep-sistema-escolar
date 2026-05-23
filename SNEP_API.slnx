@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SNEP_API/SNEP_API.csproj" Id="8a0e3813-bf5f-4b90-9b18-623d7106d275" />
+  <Project Path="WebApplication1/WebApplication1.csproj" Id="b21fb306-b961-49fe-b2ae-e7a7a3136859" />
+</Solution>

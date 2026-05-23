@@ -1,0 +1,355 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\snep_api\\data\\notificaciondata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|solutionrelative:snep_api\\data\\notificaciondata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|c:\\users\\usuario\\documents\\software\\snep_api\\snep_api\\data\\estudiantedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|solutionrelative:snep_api\\data\\estudiantedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\snep_api\\controllers\\notificacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|solutionrelative:snep_api\\controllers\\notificacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\snep_api\\data\\calificaciondata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|solutionrelative:snep_api\\data\\calificaciondata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\snep_api\\models\\calificacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|solutionrelative:snep_api\\models\\calificacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\snep_api\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|solutionrelative:snep_api\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|c:\\users\\usuario\\documents\\software\\snep_api\\snep_api\\data\\conexionbd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|solutionrelative:snep_api\\data\\conexionbd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\snep_api\\models\\inasistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|solutionrelative:snep_api\\models\\inasistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|c:\\users\\usuario\\documents\\software\\snep_api\\snep_api\\data\\inasistenciadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|solutionrelative:snep_api\\data\\inasistenciadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\snep_api\\controllers\\estudiantecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|solutionrelative:snep_api\\controllers\\estudiantecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\snep_api\\models\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|solutionrelative:snep_api\\models\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\snep_api\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|solutionrelative:snep_api\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\snep_api\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|solutionrelative:snep_api\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\snep_api\\controllers\\calificacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|solutionrelative:snep_api\\controllers\\calificacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\snep_api\\data\\usuariodata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|solutionrelative:snep_api\\data\\usuariodata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\snep_api\\data\\instituciondata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|solutionrelative:snep_api\\data\\instituciondata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\snep_api\\models\\institucion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|solutionrelative:snep_api\\models\\institucion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\snep_api\\models\\notificacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|solutionrelative:snep_api\\models\\notificacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\snep_api\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|solutionrelative:snep_api\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\snep_api\\models\\asignatura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A0E3813-BF5F-4B90-9B18-623D7106D275}|SNEP_API\\SNEP_API.csproj|solutionrelative:snep_api\\models\\asignatura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EstudianteController.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Controllers\\EstudianteController.cs",
+              "RelativeDocumentMoniker": "SNEP_API\\Controllers\\EstudianteController.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Controllers\\EstudianteController.cs",
+              "RelativeToolTip": "SNEP_API\\Controllers\\EstudianteController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T00:42:37.305Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UsuarioData.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Data\\UsuarioData.cs",
+              "RelativeDocumentMoniker": "SNEP_API\\Data\\UsuarioData.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Data\\UsuarioData.cs",
+              "RelativeToolTip": "SNEP_API\\Data\\UsuarioData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T23:57:10.383Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NotificacionController.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Controllers\\NotificacionController.cs",
+              "RelativeDocumentMoniker": "SNEP_API\\Controllers\\NotificacionController.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Controllers\\NotificacionController.cs",
+              "RelativeToolTip": "SNEP_API\\Controllers\\NotificacionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T00:51:09.842Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NotificacionData.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Data\\NotificacionData.cs",
+              "RelativeDocumentMoniker": "SNEP_API\\Data\\NotificacionData.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Data\\NotificacionData.cs",
+              "RelativeToolTip": "SNEP_API\\Data\\NotificacionData.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAkwHcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T00:36:42.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EstudianteData.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Data\\EstudianteData.cs",
+              "RelativeDocumentMoniker": "SNEP_API\\Data\\EstudianteData.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Data\\EstudianteData.cs",
+              "RelativeToolTip": "SNEP_API\\Data\\EstudianteData.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwGoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T03:07:22.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WebApiConfig.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\App_Start\\WebApiConfig.cs",
+              "RelativeDocumentMoniker": "SNEP_API\\App_Start\\WebApiConfig.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\App_Start\\WebApiConfig.cs",
+              "RelativeToolTip": "SNEP_API\\App_Start\\WebApiConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T01:18:31.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CalificacionData.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Data\\CalificacionData.cs",
+              "RelativeDocumentMoniker": "SNEP_API\\Data\\CalificacionData.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Data\\CalificacionData.cs",
+              "RelativeToolTip": "SNEP_API\\Data\\CalificacionData.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAswHcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T01:23:29.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ConexionBD.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Data\\ConexionBD.cs",
+              "RelativeDocumentMoniker": "SNEP_API\\Data\\ConexionBD.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Data\\ConexionBD.cs",
+              "RelativeToolTip": "SNEP_API\\Data\\ConexionBD.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAswD0AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T01:26:54.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Calificacion.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Models\\Calificacion.cs",
+              "RelativeDocumentMoniker": "SNEP_API\\Models\\Calificacion.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Models\\Calificacion.cs",
+              "RelativeToolTip": "SNEP_API\\Models\\Calificacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T22:21:48.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Inasistencia.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Models\\Inasistencia.cs",
+              "RelativeDocumentMoniker": "SNEP_API\\Models\\Inasistencia.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Models\\Inasistencia.cs",
+              "RelativeToolTip": "SNEP_API\\Models\\Inasistencia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T22:22:03.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InasistenciaData.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Data\\InasistenciaData.cs",
+              "RelativeDocumentMoniker": "SNEP_API\\Data\\InasistenciaData.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Data\\InasistenciaData.cs",
+              "RelativeToolTip": "SNEP_API\\Data\\InasistenciaData.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAiwJAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T03:23:24.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Estudiante.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Models\\Estudiante.cs",
+              "RelativeDocumentMoniker": "SNEP_API\\Models\\Estudiante.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Models\\Estudiante.cs",
+              "RelativeToolTip": "SNEP_API\\Models\\Estudiante.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T22:21:16.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Web.config",
+              "RelativeDocumentMoniker": "SNEP_API\\Web.config",
+              "ToolTip": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Web.config",
+              "RelativeToolTip": "SNEP_API\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-16T01:18:00.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Global.asax.cs",
+              "RelativeDocumentMoniker": "SNEP_API\\Global.asax.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Global.asax.cs",
+              "RelativeToolTip": "SNEP_API\\Global.asax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T01:24:05.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CalificacionController.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Controllers\\CalificacionController.cs",
+              "RelativeDocumentMoniker": "SNEP_API\\Controllers\\CalificacionController.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Controllers\\CalificacionController.cs",
+              "RelativeToolTip": "SNEP_API\\Controllers\\CalificacionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T01:14:09.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "InstitucionData.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Data\\InstitucionData.cs",
+              "RelativeDocumentMoniker": "SNEP_API\\Data\\InstitucionData.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Data\\InstitucionData.cs",
+              "RelativeToolTip": "SNEP_API\\Data\\InstitucionData.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAA5wHgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T00:09:01.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Institucion.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Models\\Institucion.cs",
+              "RelativeDocumentMoniker": "SNEP_API\\Models\\Institucion.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Models\\Institucion.cs",
+              "RelativeToolTip": "SNEP_API\\Models\\Institucion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T22:20:26.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Notificacion.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Models\\Notificacion.cs",
+              "RelativeDocumentMoniker": "SNEP_API\\Models\\Notificacion.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Models\\Notificacion.cs",
+              "RelativeToolTip": "SNEP_API\\Models\\Notificacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T22:22:19.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "SNEP_API\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Models\\Usuario.cs",
+              "RelativeToolTip": "SNEP_API\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T22:06:25.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Asignatura.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Models\\Asignatura.cs",
+              "RelativeDocumentMoniker": "SNEP_API\\Models\\Asignatura.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Documents\\SOFTWARE\\SNEP_API\\SNEP_API\\Models\\Asignatura.cs",
+              "RelativeToolTip": "SNEP_API\\Models\\Asignatura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T22:21:31.291Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
