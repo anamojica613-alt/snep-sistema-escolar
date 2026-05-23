@@ -1,0 +1,359 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Fredoka One&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css');
+
+/* ═══════════════════════════════════════
+RESET
+═══════════════════════════════════════ */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* ═══════════════════════════════════════
+BODY & FONDO
+═══════════════════════════════════════ */
+body {
+  font-family: 'Nunito', 'Segoe UI', sans-serif;
+  color: #1a1a1a;
+  min-height: 100vh;
+  background-image: url('../img/fondo.png');
+  background-size: 420px 420px;
+  background-repeat: repeat;
+  position: relative;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: rgba(240, 249, 255, 0.82);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Loading bar removido */
+
+/* Owl loader removido */
+
+/* ═══════════════════════════════════════
+SPLASH (index.html)
+═══════════════════════════════════════ */
+#splash {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  top: 0; left: 0;
+  z-index: 9999;
+  background: linear-gradient(135deg, #e8f4fd 0%, #d1fae5 50%, #fef9c3 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: opacity .6s ease, visibility .6s ease;
+}
+
+#splash.hide {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.owl-wrapper {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  animation: owlBounce 1s ease infinite alternate;
+  filter: drop-shadow(0 8px 16px rgba(88,204,2,0.35));
+}
+
+.birrete {
+  margin-bottom: -10px;
+  position: relative;
+  z-index: 2;
+}
+
+#splash h1 {
+  font-family: 'Fredoka One', cursive;
+  font-size: 2.6rem;
+  color: #1e3a5f;
+  margin-top: 16px;
+}
+
+#splash p {
+  font-family: 'Nunito', sans-serif;
+  color: #475569;
+  margin-top: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.dots {
+  display: flex;
+  gap: 8px;
+  margin-top: 28px;
+}
+
+.dots span {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #2563eb;
+  animation: dotPulse 1.2s ease infinite;
+}
+
+.dots span:nth-child(2) { animation-delay: .2s; background: #16a34a; }
+.dots span:nth-child(3) { animation-delay: .4s; background: #ea580c; }
+
+/* ═══════════════════════════════════════
+ANIMACIONES
+═══════════════════════════════════════ */
+@keyframes owlBounce {
+  from { transform: translateY(0); }
+  to   { transform: translateY(-18px); }
+}
+
+@keyframes dotPulse {
+  0%,100% { opacity:.3; transform: scale(.8); }
+  50%      { opacity:1;  transform: scale(1.2); }
+}
+
+@keyframes pulse {
+  0%,100% { opacity:1; }
+  50%      { opacity:0.5; }
+}
+
+/* ═══════════════════════════════════════
+NAVBAR
+═══════════════════════════════════════ */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: linear-gradient(90deg, #1e3a5f 0%, #155e75 100%);
+  height: 64px;
+  display: flex;
+  align-items: center;
+  padding: 0 28px;
+  box-shadow: 0 4px 20px rgba(0,0,0,.25);
+}
+
+.nav-brand {
+  font-family: 'Fredoka One', cursive;
+  font-size: 1.6rem;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 32px;
+  flex-wrap: nowrap;
+}
+
+.nav-links a {
+  color: rgba(255,255,255,.85);
+  font-size: .85rem;
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 20px;
+  text-decoration: none;
+  transition: background .2s, color .2s;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background: rgba(255,255,255,.18);
+  color: #fff;
+}
+
+.nav-badge {
+  margin-left: auto;
+  background: rgba(255,255,255,.15);
+  color: #fff;
+  font-size: .8rem;
+  font-weight: 700;
+  padding: 5px 14px;
+  border-radius: 20px;
+}
+
+/* ═══════════════════════════════════════
+CONTENIDO
+═══════════════════════════════════════ */
+main, .container {
+  position: relative;
+  z-index: 1;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 44px 24px 60px;
+}
+
+/* ═══════════════════════════════════════
+CARDS
+═══════════════════════════════════════ */
+.panel, .card-container, div.card {
+  background: rgba(255,255,255,.72);
+  backdrop-filter: blur(12px);
+  border-radius: 24px;
+  padding: 40px 36px;
+  box-shadow: 0 8px 40px rgba(30,58,95,.10);
+  border: 1.5px solid rgba(255,255,255,.9);
+  margin-bottom: 24px;
+}
+
+/* ═══════════════════════════════════════
+ALERTAS
+═══════════════════════════════════════ */
+.alert {
+  display: none;
+  padding: 14px 20px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 14px;
+  margin-bottom: 16px;
+  background: #d1fae5;
+  color: #065f46;
+  border: 2px solid #6ee7b7;
+}
+
+.alert.error {
+  background: #fee2e2;
+  color: #991b1b;
+  border-color: #fca5a5;
+}
+
+.alert.show {
+  display: block;
+}
+
+/* ═══════════════════════════════════════
+FORMULARIOS
+═══════════════════════════════════════ */
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 12px;
+  font-weight: 800;
+  color: #777;
+  text-transform: uppercase;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 12px 16px;
+  border: 2px solid #e5e5e5;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  background: #f7f7f7;
+  font-family: 'Nunito', sans-serif;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #1cb0f6;
+  background: white;
+}
+
+/* ═══════════════════════════════════════
+BOTONES
+═══════════════════════════════════════ */
+.btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 800;
+  margin-right: 8px;
+  margin-top: 16px;
+  font-family: 'Nunito', sans-serif;
+  transition: opacity .2s, transform .1s;
+}
+
+.btn:hover { opacity: .88; transform: translateY(-1px); }
+.btn:active { transform: translateY(0); }
+
+.btn-primary { background: #58cc02; color: white; }
+.btn-dark    { background: #1cb0f6; color: white; }
+.btn-danger  { background: #ff4b4b; color: white; }
+.btn-sm      { padding: 6px 14px; font-size: 12px; margin: 0; }
+
+/* Badge */
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 800;
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+/* ═══════════════════════════════════════
+TABLAS
+═══════════════════════════════════════ */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+thead tr { background: #f7f7f7; }
+
+th {
+  padding: 12px 16px;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 800;
+  color: #aaa;
+  text-transform: uppercase;
+}
+
+td {
+  padding: 14px 16px;
+  border-bottom: 2px solid #f7f7f7;
+  color: #444;
+  font-weight: 600;
+}
+
+/* ═══════════════════════════════════════
+RESPONSIVE
+═══════════════════════════════════════ */
+@media (max-width: 900px) {
+  nav { padding: 0 16px; }
+  .nav-links { display: none; }
+}
+
+@media (max-width: 500px) {
+  main, .container { padding: 30px 16px; }
+}
